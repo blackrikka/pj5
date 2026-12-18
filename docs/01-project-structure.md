@@ -12,6 +12,7 @@ pj5/
 │   └─ Game.Shared/        # .csproj + package.json (Unity 로컬 패키지 겸용)
 ├─ tools/                  # TableGen, HLOD 베이커, 빌드 스크립트, 봇 클라이언트
 ├─ data/                   # 기획 테이블 원본(.xlsx), 내보낸 JSON(diff 리뷰용)
+├─ art-source/             # 아트 원본(PSD/PNG), AI 생성 원본, 프롬프트 템플릿 (LFS, 락)
 ├─ docs/
 └─ .github/                # workflows/, CODEOWNERS, PR 템플릿
 ```
